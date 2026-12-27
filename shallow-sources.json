@@ -7,6 +7,13 @@
         "position":20
     },
     {
+        "url":"https://github.com/FunkinCompiler/fcpkg-cdn/releases/download/0.9.0-02/fnf090-prev5-shallow.fcpkg",
+        "label":"Official FNF (V-Slice preview 5)",
+        "description":"Ver. 0.9.0-prev5",
+        "detail":"Shallow release",
+        "position":16
+    },
+    {
         "url":"https://github.com/FunkinCompiler/fcpkg-cdn/releases/download/0.9.0-01/funkin090-prev4.1-shallpw.fcpkg",
         "label":"Official FNF (V-Slice preview 4)",
         "description":"Ver. 0.9.0-prev4.1",
